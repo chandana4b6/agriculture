@@ -1,0 +1,150 @@
+/* Basic nav styles */
+*{
+   scroll-behavior: smooth;
+}
+
+
+.nav ul {
+  list-style: none;
+  background-color: white;
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: right;
+  margin: 0;
+}
+.nav img{
+  margin-right: 600px;
+  align-items: center;
+}
+.nav ul li {
+  margin: 10px;
+  position: relative;
+}
+
+/* Common link/summary styles */
+.nav a,
+.nav summary {
+  color: rgb(33, 92, 35);
+  text-decoration: none;
+  padding: 10px;
+  display: block;
+  cursor: pointer;
+  background-color: transparent;
+  border: none;
+}
+
+/* Hover effect */
+.nav a:hover,
+.nav summary:hover {
+  background-color: rgba(255, 255, 255, 0.953);
+  border-radius: 5px;
+}
+
+/* Hide triangle icon in summary */
+summary::-webkit-details-marker {
+  display: none;
+}
+
+/* Dropdown container style */
+.dropdown {
+  position: relative;
+}
+
+/* Dropdown menu (opens below the summary in column format) */
+.dropdown-content {
+  background-color: rgb(68, 209, 115);
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  position: absolute;  /* Important to float below */
+  top: 100%;           /* Position it just below the summary */
+  left: 0;
+  z-index: 1;
+  border-radius: 5px;
+
+  display: flex;
+  flex-direction: column;  /* 🔁 KEY: make it column */
+  min-width: 160px;
+}
+
+/* Each dropdown item link */
+.dropdown-content li a {
+  color: rgb(45, 32, 32);
+  padding: 10px 20px;
+  display: block;
+  white-space: nowrap;
+}
+
+/* Hover effect on dropdown items */
+.dropdown-content li a:hover {
+  background-color: #f8faf9;
+}
+.flex{
+  position: sticky;
+   scroll-behavior: smooth;
+    overflow-y: auto;
+    padding-top: 50px;
+    display: flex;
+    height: 200px;
+    background-color: rgb(54, 49, 49);
+    color: azure;
+    justify-content: space-evenly;
+}
+.flex h3{
+  color: aquamarine;
+}
+.flex>bar{
+  color:aquamarine
+}
+.semicon {
+  padding: 20px;
+  display: flex;
+  height: 50px;
+  background-color: black;
+  color: #f8faf9;
+
+}
+
+
+/* Tablet screens */
+@media (max-width: 992px) {
+  .nav ul {
+    justify-content: center;
+  }
+  
+  .nav img {
+    margin: 0 auto;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 768px) {
+  .nav ul {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .nav img {
+    margin-bottom: 10px;
+  }
+
+  .flex {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+}
+
+/* Extra small screens */
+@media (max-width: 480px) {
+  .nav a,
+  .nav summary {
+    padding: 8px;
+    font-size: 14px;
+  }
+
+  .flex {
+    padding: 20px;
+  }
+}

@@ -1,0 +1,79 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* Slideshow container */
+/* .slideshow-container {
+  position: relative;
+  height: 100vh;
+  width: 100%;
+} */
+
+/* Each slide */
+.farming {
+  /* position: absolute; */
+  /* top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0; */
+  animation: fade 50s infinite;
+}
+
+.farming img .far {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  z-index: -1;
+}
+
+/* Text overlay */
+.text {
+  /* position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%); */
+  color: white;
+  padding: 20px 40px;
+  border-radius: 12px;
+  text-align: center;
+  z-index: 1;
+  animation-direction: top center;
+  animation-duration: 4s;
+}
+
+/* Slide timing */
+.s1 { animation-delay: 0s; }
+.s2 { animation-delay: 5s; }
+.s3 { animation-delay: 10s; }
+.s4 { animation-delay: 15s; }
+.s5 { animation-delay: 20s; }
+
+/* Keyframes for slideshow */
+/* @keyframes fade {
+  0%, 20% { opacity: 1; z-index: 1; }
+  25%, 100% { opacity: 0; z-index: 0; }
+  
+}
+@keyframes text {
+0% {
+    top: 0;
+    opacity: 0;
+  }
+  100% {
+    top: 50%;
+    transform: translate(-50%, -50%);
+    opacity: 1;
+  }
+} */
+

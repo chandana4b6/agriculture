@@ -1,0 +1,28 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.farming {
+    position: relative;
+    height: 800px;
+}
+.farming > .text{
+    position: absolute;
+    top: 50%;
+    font-size: 20px;
+    justify-self: center;
+    text-align: center;
+}
+img{
+    position:absolute;
+    opacity: 0.5;
+}
+.text{
+
+    top:30%;
+    left:20%;
+    bottom: 50%;
+}
+
